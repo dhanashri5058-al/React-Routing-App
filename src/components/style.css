@@ -1,0 +1,128 @@
+
+
+.stats-container {
+  background: #f4f6fb;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.stats-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  color: #6a1b9a;
+}
+
+.stats-title .icon {
+  font-size: 22px;
+}
+
+.stats-boxes {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.box {
+  flex: 1;
+  min-width: 180px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.box h3 {
+  color: #6a1b9a;
+  margin-bottom: 8px;
+}
+
+.box p {
+  color: #555;
+  font-weight: 500;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+}
+
+
+/* ================= ABOUT PAGE ================= */
+
+.course-card {
+  max-width: 400px;
+  margin: 20px auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.course-header {
+  background: #6a1b9a;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+.course-body {
+  padding: 20px;
+  text-align: center;
+  color: #444;
+  font-weight: 500;
+}
+
+
+
+.profile-container {
+  max-width: 400px;
+  margin: 20px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.form-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #333;
+}
+
+.form-group input {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #6a1b9a;
+}
+.company-name {
+  padding: 15px;
+  margin: 15px 0;
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 8px;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.company-name:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #f6c23e, #e74a3b);
+}

@@ -1,0 +1,61 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body Background */
+body {
+  background: linear-gradient(120deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+/* Header Section */
+.header {
+  width: 100%;
+  height: 80px;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.header h2 {
+  color: #333;
+}
+
+/* Navigation Links */
+.links {
+  display: flex;
+  gap: 25px;
+}
+
+/* Link Style */
+.links a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+/* Hover Effect */
+.links a:hover {
+  color: #764ba2;
+  transform: scale(1.1);
+}
+
+/* Router Content Section */
+.router {
+  width: 90%;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  min-height: 300px;
+}
